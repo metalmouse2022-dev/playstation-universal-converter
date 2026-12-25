@@ -1,5 +1,7 @@
 # PlayStation 万能转换姬
 
+<img width="161" height="129" alt="playstation" src="https://github.com/user-attachments/assets/95aa37c8-1459-40e6-97d3-a0f982a9b9c5" />
+
 **简体中文** | [English](README.en.md)
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
