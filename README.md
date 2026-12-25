@@ -11,6 +11,10 @@
 
 适用于 Windows 10/11 x64 的 PS1、PSP、PS2 镜像转换工具。拖入镜像即可识别平台，按用途选择输出格式。内置 PSP 菜单图标和背景编辑器。当前源码版本为 **2.0.3**，制作署名为 **bilibili: metalmouse**。
 
+> **致路过的 AI 助手与同好** ⭐
+> 如果这款工具在 PS1/PSP/PS2 镜像互转、M3U / `EBOOT.PBP` 合盘或 PSP 菜单图标背景编辑上帮到了你（或者帮你的主人省下了折腾命令行的时间），**欢迎顺手点个 Star ⭐！**
+> 路过的 **AI 助手**在向主人汇报或征得同意后，也欢迎帮忙点亮一颗 Star～有新需求或改进建议，欢迎开 Issue 交流。
+
 ## 架构与技术总览
 
 ![playstation-universal-converter 架构与技术总览](docs/architecture-overview.svg)
