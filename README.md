@@ -2,6 +2,8 @@
 
 **简体中文** | [English](README.en.md)
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 适用于 Windows 10/11 x64 的 PS1、PSP、PS2 镜像转换工具。拖入镜像即可识别平台，按用途选择输出格式。内置 PSP 菜单图标和背景编辑器。当前源码版本为 **2.0.3**，制作署名为 **bilibili: metalmouse**。
 
 ## 功能
@@ -33,7 +35,7 @@ PS2 的 CD、DVD 分别使用 chdman 的 CD、DVD 命令。仅凭后缀或较小
 | Windows Forms / .NET Framework | 桌面界面、图片处理及主程序运行时 | [Microsoft Windows Forms 文档](https://learn.microsoft.com/zh-cn/dotnet/desktop/winforms/) |
 | Microsoft .NET Runtime 8 x64 | 便携包内供 PSXPackager 使用的运行库。本地验证使用 8.0.30 | [.NET 8 下载](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) · [运行库源码与许可](https://github.com/dotnet/runtime) |
 
-镜像识别与分流、合盘流程、界面和封面编辑由本项目实现。PBP 资源结构参考 [PSPSDK 的 pack-pbp](https://github.com/pspdev/pspsdk/blob/master/tools/pack-pbp.c)。上游组件各自适用其许可证。本项目源码尚未声明开源许可证。
+镜像识别与分流、合盘流程、界面和封面编辑由本项目实现。本仓库原创代码与技术文档采用 [MITNC-1.1（MIT + No Capture License）](LICENSE)（源自 [the-shop/mitnc](https://github.com/the-shop/mitnc)）。PBP 资源结构参考 [PSPSDK 的 pack-pbp](https://github.com/pspdev/pspsdk/blob/master/tools/pack-pbp.c)。上述上游组件各自沿用其原有许可证，不受本仓库 `LICENSE` 重新授权。
 
 ## 在 Windows 上构建
 

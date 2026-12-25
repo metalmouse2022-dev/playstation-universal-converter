@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | **English**
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 A Windows 10/11 x64 utility for working with PS1, PSP, and PS2 disc images. Drop in an image to identify its platform and pick an output for your intended use. The app also includes a PSP menu artwork editor. Source version **2.0.3**, by **metalmouse on Bilibili**.
 
 ## Features
@@ -33,7 +35,7 @@ Use the **PSP 图标/背景设计** tab. Import a PNG, JPEG, BMP, or GIF. Enter 
 | Windows Forms / .NET Framework | Desktop interface, image processing, and application runtime | [Microsoft Windows Forms documentation](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/) |
 | Microsoft .NET Runtime 8 x64 | Private runtime for PSXPackager in the local portable build. Tested here with 8.0.30 | [.NET 8 downloads](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) · [runtime source and license](https://github.com/dotnet/runtime) |
 
-This project implements image detection, format selection, multi-disc workflows, the interface, and the artwork editor. The PBP resource layout follows [PSPSDK's pack-pbp](https://github.com/pspdev/pspsdk/blob/master/tools/pack-pbp.c). Each upstream component retains its own license. This project's own source has no declared open-source license.
+This project implements image detection, format selection, multi-disc workflows, the interface, and the artwork editor. Original code and documentation in this repository are licensed under [MITNC-1.1 (MIT + No Capture License)](LICENSE) (from [the-shop/mitnc](https://github.com/the-shop/mitnc)). The PBP resource layout follows [PSPSDK's pack-pbp](https://github.com/pspdev/pspsdk/blob/master/tools/pack-pbp.c). Each upstream component retains its own license and is not relicensed by this repository.
 
 ## Build on Windows
 
