@@ -1,6 +1,6 @@
 # PlayStation Universal Converter
 
-[简体中文](README.md)
+[简体中文](README.md) | **English**
 
 A Windows 10/11 x64 utility for working with PS1, PSP, and PS2 disc images. Drop in an image to identify its platform and pick an output for your intended use. The app also includes a PSP menu artwork editor. Source version **2.0.3**, by **metalmouse on Bilibili**.
 
