@@ -3,8 +3,15 @@
 [简体中文](README.md) | **English**
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: Windows 10/11](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6.svg)](#)
+[![Version: 2.0.3](https://img.shields.io/badge/Version-2.0.3-3B82F6.svg)](#)
+[![Formats: PS1 / PSP / PS2](https://img.shields.io/badge/Formats-PS1%20%7C%20PSP%20%7C%20PS2-6366F1.svg)](#)
 
 A Windows 10/11 x64 utility for working with PS1, PSP, and PS2 disc images. Drop in an image to identify its platform and pick an output for your intended use. The app also includes a PSP menu artwork editor. Source version **2.0.3**, by **metalmouse on Bilibili**.
+
+## Architecture & Technical Overview
+
+![playstation-universal-converter architecture and technical overview](docs/architecture-overview.en.svg)
 
 ## Features
 

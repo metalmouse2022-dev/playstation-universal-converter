@@ -5,8 +5,15 @@
 **简体中文** | [English](README.en.md)
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: Windows 10/11](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6.svg)](#)
+[![Version: 2.0.3](https://img.shields.io/badge/Version-2.0.3-3B82F6.svg)](#)
+[![Formats: PS1 / PSP / PS2](https://img.shields.io/badge/Formats-PS1%20%7C%20PSP%20%7C%20PS2-6366F1.svg)](#)
 
 适用于 Windows 10/11 x64 的 PS1、PSP、PS2 镜像转换工具。拖入镜像即可识别平台，按用途选择输出格式。内置 PSP 菜单图标和背景编辑器。当前源码版本为 **2.0.3**，制作署名为 **bilibili: metalmouse**。
+
+## 架构与技术总览
+
+![playstation-universal-converter 架构与技术总览](docs/architecture-overview.svg)
 
 ## 功能
 
