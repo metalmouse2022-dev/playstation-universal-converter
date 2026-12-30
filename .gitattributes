@@ -1,0 +1,10 @@
+# Normalize text files to LF to avoid Windows CRLF diff noise
+* text=auto eol=lf
+*.ps1 text eol=crlf
+
+# Binary assets
+*.png binary
+*.ico binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
